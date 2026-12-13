@@ -16,7 +16,7 @@ window.SITE_CONFIG = {
       "titleEn": "Brand identity — Coffee cup café",
       "descAr": "شعار وهوية لمقهى بأسلوب المساحة السالبة (Negative Space) يشكّل فنجان القهوة.",
       "descEn": "A café logo and identity built with negative space to form a coffee cup.",
-      "image": "",
+      "image": "works/work-1797174590634-1.webp",
       "url": "https://www.instagram.com/p/DCZ1gTjIkai/"
     },
     {
@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
       "titleEn": "Logo — Jasmine & flowers shop",
       "descAr": "شعار جديد لمتجر فل وورود.",
       "descEn": "A new logo for a jasmine and flowers shop.",
-      "image": "",
+      "image": "works/work-1797174604384-2.webp",
       "url": "https://www.instagram.com/p/DAJg8wXIwOH/"
     },
     {
@@ -32,7 +32,7 @@ window.SITE_CONFIG = {
       "titleEn": "Logo — Chicken Box restaurant",
       "descAr": "شخصية خيالية من الصحن وغطاء الطعام والملعقة والعيدان تغمز بعين وتفتح فمها مشتهية للطعام.",
       "descEn": "A playful character made from a plate, cloche, spoon and chopsticks, winking with an appetite.",
-      "image": "",
+      "image": "works/work-1797174623444-3.webp",
       "url": "https://www.instagram.com/p/C__T7ISIa06/"
     },
     {
@@ -40,7 +40,7 @@ window.SITE_CONFIG = {
       "titleEn": "Logo — Mimi Store",
       "descAr": "تصميم شعار لمتجر ميمي ستور.",
       "descEn": "Logo design for Mimi Store.",
-      "image": "",
+      "image": "works/work-1797174651905-4.webp",
       "url": "https://www.instagram.com/p/C_EGrdzINnt/"
     },
     {
@@ -48,7 +48,7 @@ window.SITE_CONFIG = {
       "titleEn": "Logo — Charity initiative",
       "descAr": "تصميم شعار لمبادرة خيرية.",
       "descEn": "Logo design for a charity initiative.",
-      "image": "",
+      "image": "works/work-1797174661080-5.webp",
       "url": "https://www.instagram.com/p/C-_GGQxI4YZ/"
     },
     {
@@ -56,7 +56,7 @@ window.SITE_CONFIG = {
       "titleEn": "Client logo commission",
       "descAr": "تصميم شعار حسب طلب العميل.",
       "descEn": "A logo designed to the client's brief.",
-      "image": "",
+      "image": "works/work-1797174679595-6.webp",
       "url": "https://www.instagram.com/p/C_bNhQ2os0f/"
     },
     {
@@ -64,7 +64,7 @@ window.SITE_CONFIG = {
       "titleEn": "Logo design",
       "descAr": "تصميم لوجو لطلب العملاء.",
       "descEn": "A logo design for client requests.",
-      "image": "",
+      "image": "works/work-1797174695970-7.webp",
       "url": "https://www.instagram.com/p/C_LnFA7Id0h/"
     },
     {
@@ -72,7 +72,7 @@ window.SITE_CONFIG = {
       "titleEn": "Logo with a hidden idea",
       "descAr": "شعار قائم على فكرة بصرية خفية.",
       "descEn": "A logo built on a hidden visual idea.",
-      "image": "",
+      "image": "works/work-1797174700240-8.webp",
       "url": "https://www.instagram.com/p/C-Vl8nqoPSc/"
     },
     {
@@ -80,7 +80,7 @@ window.SITE_CONFIG = {
       "titleEn": "Personal logo — university project",
       "descAr": "شعار بالاسم الشخصي كان اختبارًا في الجامعة.",
       "descEn": "A personal-name logo created as a university test.",
-      "image": "",
+      "image": "works/work-1797174712443-9.webp",
       "url": "https://www.instagram.com/p/C_tL4aoooZ3/"
     },
     {
@@ -88,7 +88,7 @@ window.SITE_CONFIG = {
       "titleEn": "Logo & identity — Gift shop",
       "descAr": "تصميم شعار وهوية بصرية لمحل هدايا.",
       "descEn": "Logo and visual identity for a gift shop.",
-      "image": "",
+      "image": "works/work-1797174733355-10.webp",
       "url": "https://www.instagram.com/reel/Cz6j2fvolTd/"
     },
     {
@@ -96,7 +96,7 @@ window.SITE_CONFIG = {
       "titleEn": "3D product ads",
       "descAr": "إعلانات منتجات ثلاثية الأبعاد منفذة ببلندر.",
       "descEn": "3D product advertisements made in Blender.",
-      "image": "",
+      "image": "works/work-1797174747788-11.webp",
       "url": "https://www.instagram.com/reel/DGY9KDUIh0e/"
     },
     {
@@ -104,7 +104,7 @@ window.SITE_CONFIG = {
       "titleEn": "Ad campaign — New City Hypermarket",
       "descAr": "محتوى إعلاني لهايبر المدينة الجديدة.",
       "descEn": "Advertising content for New City Hypermarket.",
-      "image": "",
+      "image": "works/work-1797174762307-12.webp",
       "url": "https://www.instagram.com/reel/DN24afH2O9Q/"
     },
     {
@@ -112,7 +112,7 @@ window.SITE_CONFIG = {
       "titleEn": "Acrylic painting on canvas",
       "descAr": "رسم بألوان الأكريليك على القماش بقياس 70×50.",
       "descEn": "Acrylic painting on canvas, 70×50 cm.",
-      "image": "",
+      "image": "works/work-1797174774984-13.webp",
       "url": "https://www.instagram.com/p/Cz4MkyCNbUz/"
     },
     {
@@ -120,7 +120,7 @@ window.SITE_CONFIG = {
       "titleEn": "Negative-space pencil drawing",
       "descAr": "رسم بالرصاص بأسلوب النيجاتيف.",
       "descEn": "A pencil drawing in negative-space style.",
-      "image": "",
+      "image": "works/work-1797174784457-14.webp",
       "url": "https://www.instagram.com/reel/CwQY23VIB_i/"
     }
   ]
