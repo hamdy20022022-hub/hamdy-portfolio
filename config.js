@@ -152,7 +152,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "works/work-1797176052212-18.webp",
+      "image": "works/work-1797177397817-18.webp",
       "url": ""
     },
     {
