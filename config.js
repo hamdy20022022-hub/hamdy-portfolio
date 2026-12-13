@@ -122,6 +122,326 @@ window.SITE_CONFIG = {
       "descEn": "A pencil drawing in negative-space style.",
       "image": "works/work-1797174784457-14.webp",
       "url": "https://www.instagram.com/reel/CwQY23VIB_i/"
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "works/work-1797175987519-15.webp",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "works/work-1797175994807-16.webp",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "works/work-1797176032543-17.webp",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "works/work-1797176052212-18.webp",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "titleAr": "",
+      "titleEn": "",
+      "descAr": "",
+      "descEn": "",
+      "image": "",
+      "url": ""
     }
   ]
 };
