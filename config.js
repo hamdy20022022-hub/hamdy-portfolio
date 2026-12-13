@@ -336,7 +336,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797178046686-41.webp",
       "url": ""
     },
     {
@@ -344,7 +344,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797178064980-42.webp",
       "url": ""
     },
     {
@@ -352,7 +352,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797178077010-43.webp",
       "url": ""
     },
     {
