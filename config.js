@@ -360,7 +360,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797178583298-44.webp",
       "url": ""
     },
     {
@@ -368,7 +368,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797178595815-45.webp",
       "url": ""
     },
     {
@@ -376,7 +376,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797178635326-46.webp",
       "url": ""
     },
     {
@@ -384,7 +384,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797178643585-47.webp",
       "url": ""
     },
     {
@@ -392,7 +392,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797178653322-48.webp",
       "url": ""
     },
     {
@@ -400,7 +400,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797178665250-49.webp",
       "url": ""
     },
     {
@@ -408,7 +408,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797178704674-50.webp",
       "url": ""
     },
     {
@@ -416,7 +416,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797178720132-51.webp",
       "url": ""
     },
     {
@@ -424,7 +424,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797178749514-52.webp",
       "url": ""
     },
     {
@@ -432,7 +432,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797178757612-53.webp",
       "url": ""
     },
     {
@@ -440,7 +440,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797178778640-54.webp",
       "url": ""
     }
   ]
