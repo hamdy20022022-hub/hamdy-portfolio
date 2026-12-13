@@ -3,7 +3,7 @@
    لا تعدّل هذا الملف يدويًا إلا بالحفاظ على صيغة JSON / Edit by hand only if you keep it valid JSON. */
 window.SITE_CONFIG = {
   "contact": {
-    "email": "",
+    "email": "hamdy20022022@gmail.com",
     "whatsapp": "",
     "linkedin": "",
     "behance": "",
