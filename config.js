@@ -160,7 +160,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177466881-19.webp",
       "url": ""
     },
     {
@@ -168,7 +168,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177484834-20.webp",
       "url": ""
     },
     {
@@ -176,7 +176,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177509450-21.webp",
       "url": ""
     },
     {
@@ -184,7 +184,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177530508-22.webp",
       "url": ""
     },
     {
@@ -192,7 +192,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177563888-23.webp",
       "url": ""
     },
     {
@@ -200,7 +200,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177590295-24.webp",
       "url": ""
     },
     {
@@ -208,7 +208,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177627131-25.webp",
       "url": ""
     },
     {
@@ -216,7 +216,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177660078-26.webp",
       "url": ""
     },
     {
@@ -224,7 +224,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177684518-27.webp",
       "url": ""
     },
     {
@@ -232,7 +232,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177706868-28.webp",
       "url": ""
     },
     {
@@ -240,7 +240,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177729726-29.webp",
       "url": ""
     },
     {
@@ -248,7 +248,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177767782-30.webp",
       "url": ""
     },
     {
@@ -256,7 +256,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177786612-31.webp",
       "url": ""
     },
     {
@@ -264,7 +264,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177800866-32.webp",
       "url": ""
     },
     {
@@ -272,7 +272,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177818190-33.webp",
       "url": ""
     },
     {
@@ -280,7 +280,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177834107-34.webp",
       "url": ""
     },
     {
@@ -288,7 +288,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177861550-35.webp",
       "url": ""
     },
     {
@@ -296,7 +296,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177884647-36.webp",
       "url": ""
     },
     {
@@ -304,7 +304,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177900051-37.webp",
       "url": ""
     },
     {
@@ -312,7 +312,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177917381-38.webp",
       "url": ""
     },
     {
@@ -320,7 +320,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177944534-39.webp",
       "url": ""
     },
     {
@@ -328,7 +328,7 @@ window.SITE_CONFIG = {
       "titleEn": "",
       "descAr": "",
       "descEn": "",
-      "image": "",
+      "image": "works/work-1797177960315-40.webp",
       "url": ""
     },
     {
