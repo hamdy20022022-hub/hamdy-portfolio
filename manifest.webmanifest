@@ -1,0 +1,15 @@
+{
+  "name": "حمدي يحيى | Hamdy Yahia",
+  "short_name": "Hamdy Yahia",
+  "description": "معرض أعمال حمدي يحيى — تصميم مواقع وهويات بصرية وموشن جرافيك.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#030d17",
+  "theme_color": "#061a2a",
+  "icons": [
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
