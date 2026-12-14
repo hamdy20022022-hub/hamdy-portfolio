@@ -1,0 +1,98 @@
+name: Optimize portfolio images
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install image optimizer
+        run: npm install --no-save --no-package-lock sharp
+
+      - name: Compress images without changing their paths
+        id: optimize
+        shell: bash
+        run: |
+          node <<'NODE'
+          const fs = require('fs');
+          const path = require('path');
+          const sharp = require('sharp');
+
+          async function walk(dir) {
+            const entries = await fs.promises.readdir(dir, { withFileTypes: true });
+            let files = [];
+            for (const entry of entries) {
+              if (entry.name === '.git' || entry.name === 'node_modules') continue;
+              const full = path.join(dir, entry.name);
+              if (entry.isDirectory()) files = files.concat(await walk(full));
+              else if (/\.(webp)$/i.test(entry.name)) files.push(full);
+            }
+            return files;
+          }
+
+          (async () => {
+            const files = await walk('.');
+            let before = 0, after = 0, optimized = 0;
+            for (const file of files) {
+              const original = fs.statSync(file).size;
+              before += original;
+              const temp = file + '.optimized.webp';
+              try {
+                await sharp(file)
+                  .rotate()
+                  .resize({ width: 1600, height: 1600, fit: 'inside', withoutEnlargement: true })
+                  .webp({ quality: 80, effort: 6 })
+                  .toFile(temp);
+                const result = fs.statSync(temp).size;
+                if (result < original) {
+                  fs.renameSync(temp, file);
+                  after += result;
+                  optimized++;
+                } else {
+                  fs.unlinkSync(temp);
+                  after += original;
+                }
+              } catch (error) {
+                if (fs.existsSync(temp)) fs.unlinkSync(temp);
+                after += original;
+                console.error('Skipped ' + file + ': ' + error.message);
+              }
+            }
+            console.log(JSON.stringify({
+              images_found: files.length,
+              images_reduced: optimized,
+              before_bytes: before,
+              after_bytes: after,
+              saved_bytes: before - after,
+              saved_percent: before ? Math.round((before - after) * 1000 / before) / 10 : 0
+            }, null, 2));
+          })().catch(error => { console.error(error); process.exit(1); });
+          NODE
+
+      - name: Commit optimized images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --all
+          if git diff --cached --quiet; then
+            echo "No image changes to commit."
+          else
+            git commit -m "Optimize portfolio images for faster loading"
+            git push
+          fi
