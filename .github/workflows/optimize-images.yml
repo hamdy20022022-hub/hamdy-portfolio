@@ -56,8 +56,8 @@ jobs:
               try {
                 await sharp(file)
                   .rotate()
-                  .resize({ width: 1600, height: 1600, fit: 'inside', withoutEnlargement: true })
-                  .webp({ quality: 80, effort: 6 })
+                  .resize({ width: 1200, height: 1200, fit: 'inside', withoutEnlargement: true })
+                  .webp({ quality: 72, effort: 6 })
                   .toFile(temp);
                 const result = fs.statSync(temp).size;
                 if (result < original) {
