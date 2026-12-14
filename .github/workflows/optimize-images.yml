@@ -94,5 +94,6 @@ jobs:
             echo "No image changes to commit."
           else
             git commit -m "Optimize portfolio images for faster loading"
+            git pull --rebase origin main
             git push
           fi
