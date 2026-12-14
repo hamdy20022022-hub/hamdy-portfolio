@@ -4,7 +4,7 @@
 window.SITE_CONFIG = {
   "contact": {
     "email": "hamdy20022022@gmail.com",
-    "whatsapp": "",
+    "whatsapp": "https://wa.me/967772989194",
     "linkedin": "",
     "behance": "",
     "instagram": "https://www.instagram.com/7mdyd/",
