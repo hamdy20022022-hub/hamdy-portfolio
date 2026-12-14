@@ -251,10 +251,14 @@ html[dir=ltr] .service-list li:hover b{transform:translate(4px,-4px)}
 .contact h2{font-size:clamp(54px,10.5vw,140px);line-height:1.12;margin:42px 0 36px;color:#fff}
 .contact h2 em{color:var(--orange-soft)}
 .contact-note{font-size:17px;line-height:2;color:#d6e4ec;max-width:620px}
-.contact-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.contact-links{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px;max-width:850px}
 .contact-links[hidden]{display:none}
-.contact-links a{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:30px;border:1px solid rgba(255,255,255,.35);font:500 14px var(--font-en);transition:.3s}
-.contact-links a:hover{background:var(--orange);border-color:var(--orange);color:#0a2538;transform:translateY(-3px)}
+.contact-links a{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-width:170px;padding:15px 22px;border-radius:16px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.07);backdrop-filter:blur(8px);font:600 14px var(--font-en);letter-spacing:.01em;transition:background .3s,border-color .3s,transform .3s,box-shadow .3s}
+.contact-links a svg{width:22px;height:22px;flex:0 0 22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.contact-links a.contact-link-whatsapp{border-color:rgba(74,222,128,.48);background:rgba(37,211,102,.13)}
+.contact-links a.contact-link-instagram{border-color:rgba(255,255,255,.32)}
+.contact-links a:hover{background:var(--orange);border-color:var(--orange);color:#0a2538;transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,.16)}
+.contact-links a:focus-visible{outline:2px solid var(--orange-soft);outline-offset:4px}
 .contact footer{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:90px;padding-top:24px;border-top:1px solid rgba(255,255,255,.22);font-size:13px;color:#d6e4ec}
 .contact footer a{color:#fff;transition:color .25s}
 .contact footer a:hover{color:var(--orange-soft)}
