@@ -119,7 +119,7 @@ html[lang=en] .welcome-slogan{font-family:var(--font-display);letter-spacing:-.0
 .primary-link:hover,.secondary-link:hover{transform:translateY(-4px)}
 .primary-link:hover{box-shadow:0 18px 40px rgba(248,149,29,.38)}
 .secondary-link:hover{border-color:var(--orange);background:rgba(248,149,29,.08)}
-.welcome-specialties{display:flex;align-items:center;flex-wrap:nowrap;white-space:nowrap;gap:10px 12px;margin-top:42px;color:var(--text-mute);font-size:clamp(10px,1.05vw,13px)}
+.welcome-specialties{display:flex;align-items:center;flex-wrap:nowrap;white-space:nowrap;gap:10px 12px;margin-top:42px;color:var(--text-mute);font-size:clamp(13px,1.15vw,15px)}
 .welcome-specialties li{display:flex;align-items:center;gap:10px;flex:0 0 auto}
 .welcome-specialties li+li::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--orange);box-shadow:0 0 10px var(--orange)}
 
@@ -323,7 +323,7 @@ html[dir=rtl] .cube-tile{text-align:right}
   .logo img{height:34px}
   .language{padding:7px 12px;font-size:11px}
   .welcome-text{font-size:14px}
-  .welcome-specialties{margin-top:30px;font-size:10px;gap:8px 7px}.welcome-specialties li{gap:7px}.welcome-specialties li+li::before{width:3px;height:3px}
+  .welcome-specialties{margin-top:30px;font-size:12px;gap:8px 5px}.welcome-specialties li{gap:5px}.welcome-specialties li+li::before{width:3px;height:3px}
   .section{padding:76px 7vw}
   .section h2{font-size:clamp(40px,11.4vw,66px)}
   .cube-perspective{width:270px;height:270px}
