@@ -359,12 +359,20 @@ dlg.querySelector("small").id = "popNote";
 function renderContactLinks(){
   const box = $("#contactLinks"); if (!box) return;
   const c = CONFIG.contact || {};
+  const icons = {
+    email: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>',
+    whatsapp: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.8a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.3-4.7A8.5 8.5 0 1 1 20.5 11.8Z"/><path d="M8.5 8.2c.3-.6.6-.6 1-.6h.4c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4 0 .7.7 1.2 1.7 2.1 2.9 2.7.3.1.5.1.7-.1l.9-1.1c.2-.2.4-.3.7-.2l1.8.9c.3.1.4.3.4.5 0 .4-.2 1.2-.8 1.7-.6.5-1.4.8-2.2.7-1.1-.1-2.5-.7-4-1.9-1.2-1-2.2-2.4-2.6-3.4-.5-1.1-.4-2.2.2-3.1Z"/></svg>',
+    instagram: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>',
+    linkedin: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v10M5 5v.01M10 19v-6a4 4 0 0 1 8 0v6M10 10v9"/></svg>',
+    behance: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h7a3 3 0 0 1 0 6H3zm0 6h8a3.5 3.5 0 0 1 0 7H3zM15 7h6M14 14h7a3.5 3.5 0 1 0-7 0Zm0 0a3.5 3.5 0 0 0 7 2"/></svg>',
+    github: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.2-4-2-5-2m10 4v-3.1a2.7 2.7 0 0 0-.8-2.1c2.7-.3 5.5-1.3 5.5-6A4.7 4.7 0 0 0 17.5 7a4.3 4.3 0 0 0-.1-3S16.4 3.7 14 5a11 11 0 0 0-6 0C5.6 3.7 4.6 4 4.6 4A4.3 4.3 0 0 0 4.5 7 4.7 4.7 0 0 0 3.3 10.8c0 4.7 2.8 5.7 5.5 6A2.7 2.7 0 0 0 8 19v2"/></svg>'
+  };
   const defs = [
+    ["whatsapp", "772989194", v => /^https?:\/\//i.test(v) ? v : null],
+    ["instagram", "Instagram", v => /^https?:\/\//i.test(v) ? v : null],
     ["email", t("mail"), v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? "mailto:" + v : null],
-    ["whatsapp", "WhatsApp", v => /^https?:\/\//i.test(v) ? v : null],
     ["linkedin", "LinkedIn", v => /^https?:\/\//i.test(v) ? v : null],
     ["behance", "Behance", v => /^https?:\/\//i.test(v) ? v : null],
-    ["instagram", "Instagram", v => /^https?:\/\//i.test(v) ? v : null],
     ["github", "GitHub", v => /^https?:\/\//i.test(v) ? v : null]
   ];
   box.replaceChildren();
@@ -372,7 +380,9 @@ function renderContactLinks(){
     const href = c[key] ? check(String(c[key]).trim()) : null;
     if (!href) return;
     const a = document.createElement("a");
-    a.href = href; a.textContent = label;
+    a.className = "contact-link contact-link-" + key;
+    a.href = href;
+    a.innerHTML = (icons[key] || "") + '<span>' + label + '</span>';
     if (!href.startsWith("mailto:")) { a.target = "_blank"; a.rel = "noopener noreferrer"; }
     box.append(a);
   });
