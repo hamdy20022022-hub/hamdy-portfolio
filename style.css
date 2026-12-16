@@ -257,6 +257,38 @@ html[dir=ltr] .service-list li:hover b{transform:translate(4px,-4px)}
 .contact-links a svg{width:22px;height:22px;flex:0 0 22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .contact-links a.contact-link-whatsapp{border-color:rgba(74,222,128,.48);background:rgba(37,211,102,.13)}
 .contact-links a.contact-link-instagram{border-color:rgba(255,255,255,.32)}
+
+/* Distinct, recognizable social marks */
+.site .contact-links a.contact-link-whatsapp{
+  border-color:rgba(37,211,102,.42);
+  background:linear-gradient(115deg,rgba(37,211,102,.16),rgba(37,211,102,.055));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06);
+}
+.site .contact-links a.contact-link-whatsapp svg{
+  width:30px;height:30px;flex-basis:30px;fill:none;stroke:none;
+  filter:drop-shadow(0 0 3px rgba(37,211,102,.78)) drop-shadow(0 0 8px rgba(37,211,102,.52)) drop-shadow(0 0 15px rgba(0,245,160,.24));
+}
+.site .contact-links a.contact-link-instagram{
+  border-color:rgba(225,48,108,.42);
+  background:linear-gradient(115deg,rgba(131,58,180,.15),rgba(245,96,64,.07));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06);
+}
+.site .contact-links a.contact-link-instagram svg{
+  width:30px;height:30px;flex-basis:30px;fill:none;stroke:none;
+  filter:drop-shadow(0 3px 8px rgba(193,53,132,.2));
+}
+.site .contact-links a.contact-link-whatsapp:hover{
+  background:linear-gradient(115deg,rgba(37,211,102,.2),rgba(0,245,160,.09));
+  border-color:rgba(37,211,102,.8);color:#fff;
+  box-shadow:0 0 12px rgba(37,211,102,.18),inset 0 0 12px rgba(37,211,102,.08);
+}
+.site .contact-links a.contact-link-instagram:hover{
+  background:linear-gradient(115deg,#833AB4,#C13584,#F56040);border-color:#e1306c;color:#fff;
+}
+@media(max-width:560px){
+  .site .contact-links{gap:10px}
+  .site .contact-links a{min-width:min(100%,150px);padding:13px 16px}
+}
 .contact-links a:hover{background:var(--orange);border-color:var(--orange);color:#0a2538;transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,.16)}
 .contact-links a:focus-visible{outline:2px solid var(--orange-soft);outline-offset:4px}
 .contact footer{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:90px;padding-top:24px;border-top:1px solid rgba(255,255,255,.22);font-size:13px;color:#d6e4ec}
@@ -343,4 +375,165 @@ html[dir=rtl] .cube-tile{text-align:right}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
   .reveal,.fig-stage{opacity:1!important;transform:none!important;scale:1!important}
   .marquee-track{animation:none}
+}
+
+
+/* ==========================================================================
+   VISUAL REFINEMENT · Hamdy Yahia
+   Keep the original identity and its signature orbit; refine hierarchy,
+   rhythm and project browsing without replacing the existing content.
+   ========================================================================== */
+:root{
+  --ice:#a9d9e8;
+  --deep:#041421;
+  --panel:#09263a;
+  --paper:#edf4f7;
+  --paper-2:#f7fafb;
+}
+.site .welcome{
+  isolation:isolate;
+  grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);
+  padding-inline:clamp(6vw,8.5vw,11vw);
+  background:
+    radial-gradient(ellipse 46% 60% at 76% 48%,rgba(13,66,100,.52),transparent 72%),
+    linear-gradient(112deg,#030e18 0%,#061a2a 54%,#09283d 100%);
+}
+.site .welcome::before{
+  width:48vw;height:48vw;inset-inline-end:-18vw;top:9%;
+  border-color:rgba(169,217,232,.13);
+  box-shadow:0 0 0 26px rgba(169,217,232,.025),0 0 0 58px rgba(169,217,232,.014);
+}
+.site .welcome-copy{max-width:620px;padding-block:26px;align-self:center}
+.site .welcome .eyebrow{margin-bottom:24px}
+.site .persistent-name{
+  font-size:clamp(58px,7.2vw,108px);
+  line-height:.98;
+  letter-spacing:-.065em;
+  text-shadow:0 14px 54px rgba(0,0,0,.32);
+}
+.site .welcome-slogan{
+  margin-top:24px;
+  font-size:clamp(32px,4.1vw,58px);
+  line-height:1.25;
+  letter-spacing:-.035em;
+}
+.site .welcome-text{
+  max-width:500px;
+  margin-top:17px;
+  color:#c2d3de;
+  font-size:clamp(15px,1.25vw,17px);
+  line-height:2.05;
+}
+.site .welcome-actions{margin-top:30px;gap:12px}
+.site .primary-link{
+  border-radius:3px;
+  box-shadow:0 12px 34px rgba(248,149,29,.17);
+}
+.site .secondary-link{border-radius:3px}
+.site .welcome-specialties{
+  margin-top:34px;
+  gap:9px 11px;
+  color:#a9bdc9;
+  font-weight:500;
+}
+.site .welcome-specialties li+li::before{
+  background:var(--ice);
+  box-shadow:0 0 9px rgba(169,217,232,.42);
+}
+.site .welcome-visual{min-height:min(740px,84vh)}
+.site .fig-stage{width:min(108%,760px);max-height:88vh}
+.site .fig-aura{
+  background:
+    radial-gradient(ellipse 44% 38% at 50% 40%,rgba(91,176,220,.2),transparent 70%),
+    radial-gradient(ellipse 30% 24% at 52% 62%,rgba(248,149,29,.13),transparent 72%);
+}
+.site .cube-gallery{
+  position:relative;
+  background:
+    radial-gradient(ellipse at 50% 54%,rgba(13,66,100,.5),transparent 52%),
+    linear-gradient(180deg,#061827 0%,#030d17 100%);
+}
+.site .cube-heading{align-items:end}
+.site .cube-heading h2{letter-spacing:-.045em}
+.site .cube-heading>p{
+  max-width:350px;
+  padding-inline-start:18px;
+  border-inline-start:1px solid rgba(169,217,232,.36);
+}
+.site .cube-area{min-height:610px}
+.site .cube-perspective{filter:drop-shadow(0 30px 34px rgba(0,0,0,.32))}
+.site .cube-face{
+  gap:4px;padding:4px;
+  background:#071f30;
+  border-color:rgba(169,217,232,.34);
+  box-shadow:inset 0 0 34px rgba(0,0,0,.28);
+}
+.site .cube-tile{
+  border-color:rgba(255,255,255,.13);
+  background:linear-gradient(145deg,#164c6b,#071b2a);
+}
+.site .cube-tile::before{
+  background:linear-gradient(145deg,rgba(169,217,232,.1),transparent 52%,rgba(248,149,29,.14));
+}
+.site .cube-tile .tile-art{
+  background-position:center;
+  transition:transform .55s cubic-bezier(.16,1,.3,1),filter .35s;
+}
+.site .cube-tile:hover .tile-art,
+.site .cube-tile:focus-visible .tile-art{transform:scale(1.08);filter:saturate(1.08)}
+.site .cube-footnote{color:#a9bdc9}
+.site .about{
+  background:linear-gradient(115deg,#edf4f7 0%,#f8fafb 64%,#e5eef3 100%);
+}
+.site .about-grid{gap:clamp(34px,7vw,110px)}
+.site .about-grid h2{max-width:700px;line-height:1.3}
+.site .about-grid p{max-width:560px;color:#35566a}
+.site .skills li{border-radius:3px;background:transparent}
+.site .services{background:#f5f8fa}
+.site .services h2{margin-bottom:54px}
+.site .service-list li{
+  padding-block:30px;
+  border-color:rgba(13,66,100,.16);
+}
+.site .service-list li::before{background:var(--orange)}
+.site .service-list h3{letter-spacing:-.025em}
+.site .contact{
+  background:
+    radial-gradient(ellipse at 84% 22%,rgba(91,176,220,.2),transparent 40%),
+    linear-gradient(125deg,#061827 0%,#0d4264 72%,#092c45 100%);
+}
+.site .contact h2{letter-spacing:-.04em}
+.site .contact-links a{border-radius:3px}
+.site .contact footer{border-color:rgba(169,217,232,.24)}
+
+@media(max-width:1000px){
+  .site .welcome{grid-template-columns:minmax(0,1fr) minmax(0,.92fr);padding-inline:6vw}
+  .site .persistent-name{font-size:clamp(48px,7.5vw,78px)}
+  .site .welcome-visual{min-height:560px}
+}
+@media(max-width:820px){
+  .site .welcome{grid-template-columns:1fr;padding:34px 7vw 82px}
+  .site .welcome-visual{min-height:0;margin-bottom:8px}
+  .site .fig-stage{width:min(90vw,500px);max-height:none}
+  .site .welcome-copy{padding-block:10px}
+  .site .persistent-name{font-size:clamp(52px,13vw,84px)}
+  .site .welcome-slogan{font-size:clamp(31px,8vw,48px)}
+  .site .cube-gallery{padding:82px 6vw 34px}
+  .site .cube-area{min-height:550px}
+}
+@media(max-width:560px){
+  .site .welcome-specialties{
+    margin-top:28px;
+    gap:7px 7px;
+    font-size:12px;
+  }
+  .site .welcome-specialties li{gap:6px}
+  .site .welcome-specialties li+li::before{width:3px;height:3px}
+  .site .cube-heading>p{padding-inline-start:12px;font-size:13px}
+  .site .cube-area{min-height:480px}
+  .site .about-grid h2{font-size:clamp(36px,10.4vw,58px)}
+  .site .service-list li{padding-block:23px}
+}
+@media(prefers-reduced-motion:reduce){
+  .site .cube-tile .tile-art{transition:none}
 }
